@@ -1,16 +1,16 @@
 # RandFailuresFS2020
 
-Randomize in-flight failures and check if you can detect them, handle them and survive. From minor panel or turbocharger failure to complete brake or engine failures.
+Randomize in-flight failures and check if you can detect them, handle them and survive. From minor panel or turbocharger failure to complete brakes or engine failures.
 You can try what would you do in case of
-- Asymetric flaps
+- Asymmetric flaps
 - Gear failure
 - Coolant leaks
 - and more
 
-Failures are randomized. You can set chance of occuring each failure in percent from 0 (failure won't occur) to 100 (failure will occur).
+In the field next to the name of the failure, you can enter the percentage chance of a failure in the range from 0% to 100%. Where 0% means that tere will be no failure, and 100% means that failure will occur.
 Failure will occur in one of four moments:
 - instantly
-- on takeof
+- on takeoff
 - after random set of secconds
 - at random altitide
 
@@ -35,8 +35,11 @@ Thanks!
 
 - After flight you can check failures list if you want. You can now click "Stop" or "Exit" button.
 
-- In order to create another flight you can click "Start" button after you have clicked "Ready to flight" in MSFS.
-
-
+- In order to create another flight you can click "Start" button after you have clicked "Ready to fly" in MSFS.
 
 Fly safe :)
+
+# Author and contact
+Mateusz "Kanaron" Godziek
+kanaron125@gmail.com
+Languages: Polish, English 
